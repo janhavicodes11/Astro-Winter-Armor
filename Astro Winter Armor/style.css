@@ -20,6 +20,7 @@ nav{
     height:15%;
     width:100%;
     background-color:red;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.551);
     
     display: flex;
     align-items: center;
@@ -40,7 +41,7 @@ nav{
     align-items: center;
     justify-content: space-between;
     width: 40%;
-    margin-right: 45%;
+    margin-right: 10%;
 }
 
 .heading2 a{
@@ -51,7 +52,78 @@ nav{
 }
 
 .search i{
-    font-size:30px;
+    font-size:20px;
+}
+
+.search{
+position: relative;
+right:10%;
+}
+
+.cart i{
+    font-size:20px;
+}
+
+.cart{
+    position: relative;
+    right:15%;
+}
+
+.person i{
+    font-size:20px;
+}
+
+.person{
+    position:relative;
+    right:20%;
+}
+
+
+img{
+    height:500px;
+    margin-left:25%;
+    margin-top:2%;
+}
+
+.texts{
+    position: absolute;
+    top:25%;
+    left:4%;
+}
+
+.texts h2{
+    color:orange;
+    font-family:poppins;
+    font-size:32px;
+}
+
+.texts h1{
+    font-family:poppins;
+}
+
+.II h2{
+position: absolute;
+top:75%;
+left:110%;
+}
+
+.II h2{
+    font-size: 32px;
+}
+
+.dollar{
+   position: absolute;
+   top:50%;
+   left:4%;
+}
+
+.dollar h1{
+    font-family:poppins;
+    font-weight: lighter;
+      
+    width: 200px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #D8D0C8;
 }
 
 
