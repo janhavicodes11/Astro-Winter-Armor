@@ -126,6 +126,121 @@ left:110%;
     border-bottom: 1px solid #D8D0C8;
 }
 
+.description {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
 
+    position: absolute;
+    top: 59%;
+    left: 4%;
+    
+}
+
+.description h3 {
+    font-size: 16px;
+    font-family: poppins;
+}
+
+.description p {
+    font-size: 13px;
+    line-height: 1.6;
+    width: 220px;
+    font-family:poppins
+}
+
+.description h4 {
+    font-size: 13px;
+    font-family: poppins;
+    width: 200px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #D8D0C8;
+}
+
+.material{
+    position:absolute;
+    top:82%;
+    left:4%;
+}
+
+.material h3{
+    font-family:poppins;
+    font-size: 16px;
+    width: 200px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #D8D0C8;
+}
+
+.shipping{
+    position:absolute;
+    top:89%;
+    left:4%;
+}
+
+.shipping h3{
+    font-family:poppins;
+    font-size: 16px;
+    width: 200px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #D8D0C8;
+}
+
+
+.Size{
+  position: absolute;
+  top:28%;
+  left:74%;
+
+}
+.Size h2{
+    font-family: poppins;
+    font-weight: bold;
+}
+
+.size-buttons{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    position: absolute;
+    top: 34%;
+    left: 67%;
+}
+
+.size-buttons button:nth-child(2) {
+    background-color: #E9680B;
+    color: white;
+}
+
+.size-buttons button {
+    width: 55px;
+    height: 50px;
+
+    border: none;
+    border-radius: 12px;
+    background-color: #F1EAE3;
+
+    font-size: 15px;
+    cursor: pointer;
+    font-family: poppins;
+}
+
+.size-guide{
+   position: absolute;
+    top: 44%;
+    left: 73%;
+    
+}
+
+.size-guide h3{
+font-family: poppins;
+font-size: 15px;
+font-weight: lighter;
+ width: 150px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #D8D0C8;;
+}
 
 
