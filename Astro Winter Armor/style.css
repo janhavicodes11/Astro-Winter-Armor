@@ -243,4 +243,25 @@ font-weight: lighter;
     border-bottom: 1px solid #D8D0C8;;
 }
 
+#color{
+    display: flex;
+    align-items: center;
+    position: absolute;
+    right:21%;
+    top:52%;
+}
 
+#color h2{
+    font-family: poppins;
+    font-weight: 700;
+}
+
+.box1{
+    height:90px;
+    width:90px;
+    background-color: #E9680B;
+    position: absolute;
+    left:70%;
+    top:60%;
+    border-radius: 8px;
+}
