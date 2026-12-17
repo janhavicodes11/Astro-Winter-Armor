@@ -9,7 +9,7 @@ A modern, product-focused e-commerce landing page for **ASTRO Winter Armor II**,
 
 ## Project Preview
 
-![ASTRO Winter Armor Preview](Astro Winter Armor/images/Astro preview image.png)
+![ASTRO Winter Armor Preview](https://github.com/janhavicodes11/Astro-Winter-Armor/blob/main/Astro%20Winter%20Armor/images/Astro%20preview%20image.png)
 
 ## About the Project
 
