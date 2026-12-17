@@ -5,7 +5,7 @@ A modern, product-focused e-commerce landing page for **ASTRO Winter Armor II**,
 
 ## Live Demo
 
-**[View Live Website](YOUR_DEPLOYED_WEBSITE_URL)**
+**[View Live Website](https://astro-winterarmor.netlify.app/)**
 
 ## Project Preview
 
