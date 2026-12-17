@@ -1,11 +1,15 @@
 
 # ASTRO — Winter Armor | Product Landing Page
 
-A modern, product-focused e-commerce landing page for **ASTRO Winter Armor II**, a premium winter jacket. This project recreates a detailed product page design using HTML and CSS, with a focus on layout structuring, Flexbox, positioning, spacing, and visual alignment.
+A modern, product-focused e-commerce landing page for **ASTRO Winter Armor II**, a premium winter jacket. Built using HTML and CSS, focusing on Flexbox, positioning properties, spacing, alignment, and visual design.
 
-## Preview
+## Live Demo
 
-A product page featuring a clean aesthetic, warm neutral backgrounds, bold typography, and vibrant orange accents.
+**[View Live Website](YOUR_DEPLOYED_WEBSITE_URL)**
+
+## Project Preview
+
+![ASTRO Winter Armor Preview](Astro Winter Armor/images/Astro preview image.png)
 
 ## About the Project
 
@@ -36,10 +40,10 @@ The primary objective was to translate a given design reference into a structure
 
 ## CSS Concepts Practised
 
-- **CSS Flexbox:** Used for navigation alignment, horizontal layouts, feature cards, and content distribution.
+- **CSS Flexbox:** Navigation alignment, horizontal layouts, feature cards, and content distribution.
 - **Position Properties:** Practised `position: relative` and `position: absolute` for element placement and alignment.
-- **Spacing & Alignment:** Used margin, padding, gap, and alignment properties to structure the interface.
-- **CSS Grid:** Used for organizing the product feature showcase.
+- **Spacing & Alignment:** Used margin, padding, gap, and alignment properties.
+- **CSS Grid:** Organized the product feature showcase.
 - **Box Model:** Applied `box-sizing: border-box` for consistent element sizing.
 - **Image Handling:** Used image sizing and `object-fit` to maintain the visual presentation of product images.
 
@@ -52,6 +56,7 @@ ASTRO-Winter-Armor/
 ├── style.css
 │
 └── images/
+    ├── preview.png
     ├── jacket-1.png
     ├── jacket-red.webp
     ├── jacket-black.webp
@@ -86,7 +91,7 @@ Building this page helped me understand how individual CSS properties work toget
 
 Some key takeaways:
 
-- Structuring complex layouts using Flexbox.
+- Structuring layouts using CSS Flexbox.
 - Understanding relative and absolute positioning.
 - Managing spacing and alignment across multiple sections.
 - Breaking down a design reference into smaller, manageable components.
@@ -99,3 +104,4 @@ Created as part of a frontend development assignment focused on **CSS Flexbox an
 ---
 
 **Built with HTML & CSS.**
+
